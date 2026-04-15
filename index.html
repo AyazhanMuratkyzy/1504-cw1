@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<header>
+    <p id="bold">Skills Tracker</p>
+    <p>ayazhanzhunisbay@gmail.com</p>
+    <button id="1btn">Log out</button>
+</header>
+
+<body>
+    <div id="top">
+        <div class="col">
+            <p>Dashboard</p>
+            <h1>Skill Learning Tracker</h1>
+            <p>Track your skills, practise sessions, and consistency</p>
+        </div>
+        <button id="btn">Add Skill</button>
+    </div>
+
+    <div id="containers">
+        <div class="box">
+            <p>Total Skills</p>
+            <h3>6</h3>
+        </div>
+        <div class="box">
+            <p>Practice Sessions</p>
+            <h3>24</h3>
+        </div>
+        <div class="box">
+            <p>Current Streak</p>
+            <h3>7 days</h3>
+        </div>
+        <div class="box">
+            <p>Hours Practiced</p>
+            <h3>18h</h3>
+        </div>
+    </div>
+    <h2>Your Skills</h2>
+    <div id="skills">
+        <div class="boxx">
+            <h3>English</h3>
+            <p>Intermediate</p>
+        </div>
+        <div class="boxx">
+            <h3>English</h3>
+            <p>Intermediate</p>
+        </div>
+        <div class="boxx">
+            <h3>English</h3>
+            <p>Intermediate</p>
+        </div>
+    </div>
+
+    <h2>Recent Sessions</h2>
+    <div id="smthng">
+        <div class="lbox">
+            <h3>Speaking practise</h3>
+            <p>English</p>
+        </div>
+        <div class="lbox">
+            <h3>Speaking practise</h3>
+            <p>English</p>
+        </div>
+        <div class="lbox">
+            <h3>Speaking practise</h3>
+            <p>English</p>
+        </div>
+    </div>
+
+
+</body>
+<script>
+    document.body.style.padding = "20px"
+
+
+    document.querySelector("header").style.display = "flex"
+    document.querySelector("header").style.flexDirection = "row"
+    document.querySelector("header").style.justifyContent = "space-between"
+
+    document.getElementById("1btn").style.height = "30px"
+    document.getElementById("1btn").style.backgroundColor = "white"
+    document.getElementById("1btn").style.borderRadius = "10px"
+
+
+    document.getElementById("top").style.display = "flex"
+    document.getElementById("top").style.justifyContent = "space-between"
+    document.getElementById("top").style.marginTop = "30px"
+
+    document.getElementById("btn").style.height = "30px"
+    document.getElementById("btn").style.backgroundColor = "white"
+    document.getElementById("btn").style.borderRadius = "10px"
+
+    document.getElementById("containers").style.display = "flex"
+    document.getElementById("containers").style.width = "1400px"
+    document.getElementById("containers").style.height = "100px"
+    document.getElementById("containers").style.gap = "20px"
+
+    let boxes = document.querySelectorAll(".box");
+
+    boxes.forEach(box => {
+        box.style.padding = "10px";
+        box.style.width = "250px"
+        box.style.borderRadius = "20px"
+        box.style.border = "1px solid black"
+    });
+
+    document.getElementById("skills").style.display = "flex"
+    document.getElementById("skills").style.gap = "20px"
+    document.getElementById("skills").style.width = "1400px"
+
+    let boxxes = document.querySelectorAll(".boxx");
+
+    boxxes.forEach(boxx => {
+        boxx.style.padding = "10px";
+        boxx.style.width = "380px";
+        boxx.style.borderRadius = "20px"
+        boxx.style.border = "1px solid black"
+    });
+
+    document.getElementById("smthng").style.display = "flex"
+    document.getElementById("smthng").style.flexDirection = "column"
+    document.getElementById("smthng").style.gap = "20px"
+
+    let lboxes = document.querySelectorAll(".lbox");
+
+    lboxes.forEach(lbox => {
+        lbox.style.padding = "10px"
+        lbox.style.borderRadius = "20px"
+        lbox.style.border = "1px solid black"
+    });
+
+    document.getElementById("bold").style.fontWeight = "bold";
+
+
+</script>
+
+</html>
